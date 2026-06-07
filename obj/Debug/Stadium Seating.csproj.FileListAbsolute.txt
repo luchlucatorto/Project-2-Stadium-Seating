@@ -1,0 +1,10 @@
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 2\Stadium Seating\Stadium Seating\obj\Debug\Stadium Seating.csproj.AssemblyReference.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 2\Stadium Seating\Stadium Seating\obj\Debug\StadiumSeating.Form1.resources
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 2\Stadium Seating\Stadium Seating\obj\Debug\Stadium_Seating.Properties.Resources.resources
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 2\Stadium Seating\Stadium Seating\obj\Debug\Stadium Seating.csproj.GenerateResource.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 2\Stadium Seating\Stadium Seating\obj\Debug\Stadium Seating.csproj.CoreCompileInputs.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 2\Stadium Seating\Stadium Seating\bin\Debug\Stadium Seating.exe.config
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 2\Stadium Seating\Stadium Seating\bin\Debug\Stadium Seating.exe
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 2\Stadium Seating\Stadium Seating\bin\Debug\Stadium Seating.pdb
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 2\Stadium Seating\Stadium Seating\obj\Debug\Stadium Seating.exe
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 2\Stadium Seating\Stadium Seating\obj\Debug\Stadium Seating.pdb
